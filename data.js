@@ -161,7 +161,7 @@ var APP_DATA = {
     },
     {
       "id": "3-4-c-cha-gisu-vc-cy-thnh-gi",
-      "name": "4. Ðức Chúa Giê-su Vác Cây Thánh Giá",
+      "name": "四、耶稣背十字架上山",
       "levels": [
         {
           "tileSize": 256,
@@ -209,14 +209,14 @@ var APP_DATA = {
         {
           "yaw": 0.66061327614063,
           "pitch": -0.6363281998126844,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Trên đường lên Núi Sọ</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Khi điệu Đức Giê-su đi, họ bắt một người từ miền quê lên, tên là Si-môn, gốc Ky-rê-nê, đặt thập giá lên vai cho ông vác theo sau Đức Giê-su. Dân chúng đi theo Người đông lắm, trong số đó có nhiều phụ nữ vừa đấm ngực vừa than khóc Người. Đức Giê-su quay lại phía các bà mà nói: “Hỡi chị em thành Giê-ru-sa-lem, đừng khóc thương tôi làm gì. Có khóc thì khóc cho phận mình và cho con cháu. Vì này đây sẽ tới những ngày người ta phải nói: ‘Phúc thay đàn bà hiếm hoi, người không sinh không đẻ, kẻ không cho bú mớm!’ Bấy giờ người ta sẽ bắt đầu nói với núi non: Đổ xuống chúng tôi đi!, và với gò nổng: Phủ lấp chúng tôi đi! Vì cây xanh tươi mà người ta còn đối xử như thế, thì cây khô héo sẽ ra sao?” Có hai tên gian phi cũng bị điệu đi hành quyết cùng với Người.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(Luca 23:26-31)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">耶稣背十字架上山</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">他们把耶稣带走的时候，就抓住一个从田间来的基勒乃人西满，把十字架放在他肩上，叫他在耶稣后面背着。有许多人民及妇女跟随着耶稣，妇女搥胸痛哭他。耶稣转身向她们说：「耶路撒冷女子！你们不要哭我，但应哭你们自己及你们的子女，因为日子将到，那时，人要说：那荒胎的，那没有生产过的胎，和没有哺养过的乳，是有福的。那时，人要开始对高山说：倒在我们身上罢！对丘陵说：盖起我们来罢！如果对于青绿的树木，他们还这样做，对于枯槁的树木，又将怎样呢？」<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(路加福音 23:26-31)</div>"
         }
       ]
     },
     {
       "id": "4-5-c-cha-gisu-chu-cht-trn-cy-thnh-gi",
-      "name": "5. Ðức Chúa Giê-su Chịu Chết Trên Cây Thánh Giá",
+      "name": "五、耶稣死在十字架上",
       "levels": [
         {
           "tileSize": 256,
@@ -258,8 +258,8 @@ var APP_DATA = {
         {
           "yaw": 0.4895233345042449,
           "pitch": -0.6379339964485311,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su chịu đóng đinh vào thập giá</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Bấy giờ ông Phi-la-tô trao Đức Giê-su cho họ đóng đinh vào thập giá.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su chịu đóng đinh vào thập giá</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Chính Người vác lấy thập giá đi ra, đến nơi gọi là Cái Sọ, tiếng Híp-ri là Gôn-gô-tha; tại đó, họ đóng đinh Người vào thập giá, đồng thời cũng đóng đinh hai người khác nữa, mỗi người một bên, còn Đức Giê-su thì ở giữa. Ông Phi-la-tô cho viết một tấm bảng và treo trên thập giá; bảng đó có ghi: “Giê-su Na-da-rét, vua dân Do-thái.” Trong dân Do-thái, có nhiều người đọc được bảng đó, vì nơi Đức Giê-su bị đóng đinh là một địa điểm ở gần thành. Tấm bảng này viết bằng các tiếng: Híp-ri, La-tinh và Hy-lạp. Các thượng tế của người Do-thái nói với ông Phi-la-tô: “Xin ngài đừng viết: ‘Vua dân Do-thái’, nhưng viết: ‘Tên này đã nói: Ta là vua dân Do-thái’.” Ông Phi-la-tô trả lời: “Ta viết sao, cứ để vậy!”</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Lính tráng chia nhau áo xống của Đức Giê-su</b></div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đóng đinh Đức Giê-su vào thập giá xong, lính tráng lấy áo xống của Người chia làm bốn phần, mỗi người một phần; họ lấy cả chiếc áo dài nữa. Nhưng chiếc áo dài này không có đường khâu, dệt liền từ trên xuống dưới. Vậy họ nói với nhau: “Đừng xé áo ra, cứ bắt thăm xem ai được.” Thế là ứng nghiệm lời Kinh Thánh: Áo xống tôi, chúng đem chia chác, cả áo dài, cũng bắt thăm luôn. Đó là những điều lính tráng đã làm.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su và thân mẫu của Người</b></div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đứng gần thập giá Đức Giê-su, có thân mẫu Người, chị của thân mẫu, bà Ma-ri-a vợ ông Cơ-lô-pát, cùng với bà Ma-ri-a Mác-đa-la. Khi thấy thân mẫu và môn đệ mình thương mến đứng bên cạnh, Đức Giê-su nói với thân mẫu rằng: “Thưa Bà, đây là con của Bà.” Rồi Người nói với môn đệ: “Đây là mẹ của anh.” Kể từ giờ đó, người môn đệ rước bà về nhà mình.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su chết trên thập giá</b></div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Sau đó, Đức Giê-su biết là mọi sự đã hoàn tất. Và để ứng nghiệm lời Kinh Thánh, Người nói: “Tôi khát!” Ở đó, có một bình đầy giấm. Người ta lấy miếng bọt biển có thấm đầy giấm, buộc vào một nhành hương thảo, rồi đưa lên miệng Người. Nhắp xong, Đức Giê-su nói: “Thế là đã hoàn tất!” Rồi Người gục đầu xuống và trao Thần Khí.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(Gioan 19:16-30)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">耶稣死在十字架上</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">于是比拉多把耶稣交给他们去钉死。他们就把耶稣带去了。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">耶稣自己背着十字架出来，到了一个名叫「髑髅」的地方，希伯来话叫「哥耳哥达」，他们就在那里把他钉在十字架上，同他一起另有两个人：一个在这边，一个在那边，耶稣在中间。比拉多写了个牌子，放在十字架上端，写的是：「纳匝肋人耶稣，犹太人的君王。」这牌子有许多犹太人唸了，因为耶稣被钉在十字架上的地方离城很近，字是用希伯来、罗马和希腊文写的。于是犹太人的司祭长就对比拉多说：「不要写犹太人的君王，该写他自己说：我是犹太人的君王。」比拉多答复说：「我写了，就写了。」</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">兵士将耶稣钉在十字架上后，拿了他的衣服，分成四分，每人一分；又拿了长衣，因那长衣是无缝的，由上到下浑然织成，所以他们彼此说：「我们不要把它撕开，我们掷骰，看是谁的。」这就应验了经上的话：「他们瓜分了我的衣服，为我的长衣，他们拈阄。」士兵果然这样作了。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">在耶稣的十字架傍，站着他的母亲和他母亲的姊妹，还有克罗帕的妻子玛利亚和玛利亚玛达肋纳。耶稣看见母亲，又看见他所爱的门徒站在旁边，就对母亲说：「女人，看，你的儿子！」然后，又对那门徒说：「看，你的母亲！」就从那时起，那门徒把她接到自己家里。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">此后，耶稣因知道一切事都完成了，为应验经上的话，遂说：「我渴。」有一个盛满了醋的器皿放在那里，有人便将海绵浸满了醋，绑在长枪上，送到他的口边。耶稣一尝了那醋，便说：「完成了。」就低下头，交付了灵魂。<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(若望福音 19:16-30)</div>"
         }
       ]
     }
