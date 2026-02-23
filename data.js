@@ -2,7 +2,7 @@ var APP_DATA = {
   "scenes": [
     {
       "id": "0-1-c-cha-gisu-lo-bun--m-hi-mu",
-      "name": "1. Đức Chúa Giê-su Lo Buồn Đổ Mồ Hôi Máu",
+      "name": "一、耶稣山园祈祷",
       "levels": [
         {
           "tileSize": 256,
@@ -44,14 +44,14 @@ var APP_DATA = {
         {
           "yaw": 0.8315975342972379,
           "pitch": -0.1932127154048935,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su cầu nguyện tại vườn Ghết-sê-ma-ni</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Bấy giờ Đức Giê-su đi cùng với các ông đến một thửa đất gọi là Ghết-sê-ma-ni. Người nói với các môn đệ: “Anh em ngồi lại đây, Thầy đến đàng kia cầu nguyện.” Rồi Người đưa ông Phê-rô và hai người con ông Dê-bê-đê đi theo. Người bắt đầu cảm thấy buồn rầu xao xuyến. Bấy giờ Người nói với các ông: “Tâm hồn Thầy buồn đến chết được. Anh em ở lại đây mà canh thức với Thầy.” Người đi xa hơn một chút, sấp mặt xuống, cầu nguyện rằng: “Lạy Cha, nếu có thể được, xin cho con khỏi phải uống chén này. Tuy vậy, xin đừng theo ý con, mà xin theo ý Cha.” Rồi Người đến chỗ các môn đệ, thấy các ông đang ngủ, liền nói với ông Phê-rô: “Thế ra anh em không thể canh thức nổi với Thầy một giờ sao? Anh em hãy canh thức và cầu nguyện, để khỏi lâm vào cơn cám dỗ. Vì tinh thần thì hăng say, nhưng thể xác lại yếu hèn.” Người lại đi cầu nguyện lần thứ hai và nói: “Lạy Cha, nếu con cứ phải uống chén này mà không sao tránh khỏi, thì xin vâng ý Cha.” Rồi Người lại đến, thấy các môn đệ vẫn đang ngủ, vì mắt họ nặng trĩu. Người để mặc các ông mà đi cầu nguyện lần thứ ba, nói lại cũng một lời đó. Bấy giờ Người đến chỗ các môn đệ và nói với các ông: “Lúc này mà còn ngủ, còn nghỉ sao? Này, đến giờ Con Người bị nộp vào tay những kẻ tội lỗi. Đứng dậy, ta đi nào! Kìa kẻ nộp Thầy đã tới!”<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(Mátthêu 26:36-46)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">耶稣山园祈祷</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">随后，耶稣同他们来到一个名叫革责玛尼的庄园里，便对门徒说：「你们坐在这里，等我到那边去祈祷。」遂带了伯多禄和载伯德的两个儿子同去，开始忧闷恐怖起来，对他们说：「我的心灵忧闷得要死，你们留在这里同我一起醒寤罢！」他稍微前行，就俯首至地祈祷说：「我父！若是可能，就让这杯离开我罢！但不要照我，而要照你所愿意的。」他来到门徒那里，见他们睡着了，便对伯多禄说：「你们竟不能同我醒寤一个时辰吗？醒寤祈祷罢！免陷于诱惑；心神固然切愿，但肉体却软弱。」他第二次再去祈祷说：「我父！如果这杯不能离去，非要我喝不可，就成就你的意愿罢！」他又回来，见他们仍然睡着，因为他们的眼睛很是沈重。他再离开他们，第三次去祈祷，又说了同样的话。然后回到门徒那里，对他们说：「你们睡下去罢！休息罢！看，时候到了，人子就要被交于罪人手里。起来，我们去罢！看，那出卖我的已来近了。」<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(玛窦福音 26:36-46)</div>"
         }
       ]
     },
     {
       "id": "1-2-c-cha-gisu-chu-nh-n",
-      "name": "2. Đức Chúa Giê-su Chịu Đánh Đòn",
+      "name": "二、耶稣受鞭打之刑",
       "levels": [
         {
           "tileSize": 256,
@@ -99,14 +99,14 @@ var APP_DATA = {
         {
           "yaw": -0.0021049083788469147,
           "pitch": -0.4432680786781624,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su ra trước tổng trấn Phi-la-tô</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Vừa tảng sáng, các thượng tế đã họp bàn với các kỳ mục và kinh sư, tức là toàn thể Thượng Hội Đồng. Sau đó, họ trói Đức Giê-su lại và giải đi nộp cho ông Phi-la-tô.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Ông Phi-la-tô hỏi Người: “Ông là vua dân Do-thái sao?” Người trả lời: “Đúng như ngài nói đó.” Các thượng tế tố cáo Người nhiều tội, nên ông Phi-la-tô lại hỏi Người: “Ông không trả lời gì sao? Nghe kìa, họ tố cáo ông biết bao nhiêu tội!” Nhưng Đức Giê-su không trả lời gì nữa, khiến ông Phi-la-tô phải ngạc nhiên.</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Vào mỗi dịp lễ lớn, ông thường phóng thích cho dân một người tù, tùy ý họ xin. Khi ấy có một người tên là Ba-ra-ba, đang bị giam với những tên phiến loạn đã giết người trong một vụ nổi dậy. Đám đông kéo nhau lên yêu cầu tổng trấn ban ân xá như thường lệ. Đáp lời họ yêu cầu, ông Phi-la-tô hỏi: “Các ông có muốn ta phóng thích vua dân Do-thái cho các ông không?” Bởi ông thừa biết chỉ vì ghen tị mà các thượng tế nộp Người. Nhưng các thượng tế sách động đám đông đòi ông Phi-la-tô phóng thích tên Ba-ra-ba thì hơn. Ông Phi-la-tô lại hỏi: “Vậy ta phải xử thế nào với người mà các ông gọi là vua dân Do-thái?” Họ la lên: “Đóng đinh nó vào thập giá!” Ông Phi-la-tô lại hỏi: “Nhưng ông ấy đã làm điều gì gian ác?” Họ càng la to: “Đóng đinh nó vào thập giá!” Vì muốn chiều lòng đám đông, ông Phi-la-tô phóng thích tên Ba-ra-ba, truyền đánh đòn Đức Giê-su, rồi trao Người cho họ đóng đinh vào thập giá.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(Mác-cô 15:1-15)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">耶稣受鞭打之刑</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">一到清晨，司祭长、长老及经师，和全体公议会商讨完毕，就把耶稣捆绑了，解送给比拉多。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">比拉多问他说：「你是犹太人的君王吗？」耶稣回答说：「你说的是。」司祭长控告他许多事；比拉多又问他说：「你看，他们控告你这么多的事，你什么都不回答吗？」耶稣仍没有回答什么，以致比拉多大为惊异。</div></span><o:p></o:p></p><p class=\"MsoNormal\"><br></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">每逢节日，总督惯常给民众释放一个他们所要求的囚犯。当时，有一个名叫巴辣巴的，他是与那些在暴动中杀人的暴徒一同被囚的。群众上去，要求照常给他们办理。比拉多回答他们说：「你们愿意我给你们释放犹太人的君王吗？」他原知道司祭长是由于嫉妒才把耶稣解送来的。但是，司祭长却煽动群众，宁要给他们释放巴辣巴。比拉多又向他们说：「那么，对你们所称的犹太人君王，我可怎么办呢？」他们又喊说：「钉他在十字架上！」比拉多对他们说：「他作了什么恶事？」他们越发喊说：「钉他在十字架上！」比拉多愿意满足群众，就给他们释放了巴辣巴，把耶稣鞭打后，交给他们，钉在十字架上。<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(马尔谷福音 15:1-15)</div>"
         }
       ]
     },
     {
       "id": "2-3-c-cha-gisu-chu-i-mo-gai",
-      "name": "3. Ðức Chúa Giê-su Chịu Ðội Mão Gai",
+      "name": "三、耶稣受茨冠之苦辱",
       "levels": [
         {
           "tileSize": 256,
@@ -154,8 +154,8 @@ var APP_DATA = {
         {
           "yaw": -0.7943040273107442,
           "pitch": -0.21542148670605954,
-          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Đức Giê-su bị làm nhục</span><o:p></o:p></p>",
-          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">Lính điệu Đức Giê-su vào bên trong công trường, tức là dinh tổng trấn, và tập trung cả cơ đội lại. Chúng khoác cho Người một tấm áo điều, và kết một vòng gai làm vương miện đặt lên đầu Người. Rồi chúng bái chào Người: “Vạn tuế đức vua dân Do-thái!” Chúng lấy cây sậy đập lên đầu Người, khạc nhổ vào Người, và quỳ gối bái lạy. Chế giễu chán, chúng lột áo điều ra, và cho Người mặc áo lại như trước. Sau đó, chúng dẫn Người đi để đóng đinh vào thập giá.<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(Mác-cô 15:16-20)</div>"
+          "title": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">耶稣受茨冠之苦辱</span><o:p></o:p></p>",
+          "text": "<p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">兵士把耶稣带到庭院里面，即总督府内，把全队叫齐，给耶稣穿上紫红袍，编了一个茨冠给他戴上，开始向他致敬说：「犹太人的君王，万岁！」然后用一根芦苇敲他的头，向他吐唾沫，屈膝朝拜他。他们戏弄了耶稣之后，就给他脱去紫红袍，给他穿上他自己的衣服，然后带他出去，把他钉在十字架上。<o:p></o:p></span></p><p class=\"MsoNormal\"><span style=\"font-size: 14pt; line-height: 115%;\">(马尔谷福音 15:16-20)</div>"
         }
       ]
     },
